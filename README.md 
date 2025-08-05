@@ -1,0 +1,18 @@
+# Student Performance Predictor 
+
+This is a beginner-friendly machine learning project that uses Linear Regression to predict student scores based on the number of study hours.
+
+## Tech Stack
+- Python
+- Pandas
+- scikit-learn
+- Matplotlib
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+python3 student_performance_predictor.py
+
+Output
+The model predicts scores and plots a regression line based on study hours.
